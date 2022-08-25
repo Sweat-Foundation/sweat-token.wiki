@@ -4,10 +4,14 @@ Smart contract that implements the [NEP-141](https://github.com/near/NEPs/blob/m
 
 ## Concepts
 
-**Token account**, an account with the contract code deployed to it.
-**Oracle account**, an account in an allow-list to provide steps activity data to the token (call the `record_batch` contract method).
-**Oracle**, a service that provides verified physical activity data. Has access to Oracle account keys.
-**Formula**, a function that specifies conversion rate of physical activity data to fungible token. 
+**Token account** - an account with the contract code deployed to it.
+
+**Oracle account** - an account in an allow-list to provide steps activity data to the token (call the `record_batch` contract method).
+
+**Oracle** - a service that provides verified physical activity data. Has access to Oracle account keys.
+
+**Formula** - a function that specifies conversion rate of physical activity data to fungible token. 
+
 
 ## Overview
 
