@@ -1,6 +1,6 @@
 # SWEAT the TOKEN
 
-Smart contract that implements the [NEP-141](https://github.com/near/NEPs/blob/master/neps/nep-0141.md) fungible token standard, as well as [NEP-146](https://github.com/near/NEPs/blob/master/specs/Standards/Tokens/FungibleToken/Metadata.md) metadata and [NEP-297](https://nomicon.io/Standards/Tokens/FungibleToken/Event) events standard extensions.
+Smart contract that implements the [NEP-141](https://github.com/near/NEPs/blob/master/neps/nep-0141.md) fungible token standard, as well as [NEP-148](https://github.com/near/NEPs/blob/master/specs/Standards/Tokens/FungibleToken/Metadata.md) metadata and [NEP-297](https://nomicon.io/Standards/Tokens/FungibleToken/Event) events standard extensions.
 
 ## Concepts
 
@@ -23,7 +23,7 @@ Main purpose of the contract is converting users steps activity data (provided b
 ## Methods
 
 ### Standard methods
-Contract implements standard methods of NEP-141 (`ft_transfer`, `ft_transfer_call`, view methods `ft_total_supply`, `ft_balance_of`), [storage staking](https://nomicon.io/Standards/StorageManagement) methods (`storage_deposit`, `storage_withdraw`, `storage_unregister`, view methods `storage_balance_of` and `storage_balance_bounds`), and [NEP-146](https://github.com/near/NEPs/blob/master/specs/Standards/Tokens/FungibleToken/Metadata.md) metadata view method `ft_metadata`. All of these behave according to the standards.
+Contract implements standard methods of NEP-141 (`ft_transfer`, `ft_transfer_call`, view methods `ft_total_supply`, `ft_balance_of`), [storage staking](https://nomicon.io/Standards/StorageManagement) methods (`storage_deposit`, `storage_withdraw`, `storage_unregister`, view methods `storage_balance_of` and `storage_balance_bounds`), and [NEP-148](https://github.com/near/NEPs/blob/master/specs/Standards/Tokens/FungibleToken/Metadata.md) metadata view method `ft_metadata`. All of these behave according to the standards.
 
 ### Custom methods
 
